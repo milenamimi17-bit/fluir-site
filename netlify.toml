@@ -1,0 +1,17 @@
+# ══════════════════════════════════════════════════════
+# Fluir Consultoria — Configuração Netlify
+# ══════════════════════════════════════════════════════
+
+[build]
+  publish = "."
+
+# Notificação de e-mail ao receber formulário de contato
+# Netlify enviará um e-mail para fluir@fluirconsultoria.com
+# cada vez que alguém preencher o formulário do site.
+
+[[notifications]]
+  event = "submission"
+  form_name = "contato-fluir"
+  type = "email"
+  to = "fluir@fluirconsultoria.com"
+  subject = "Nova mensagem — Fluir Consultoria"
